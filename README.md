@@ -1,4 +1,4 @@
-<!-- Please do not change this logo with link -->
+<!-- MPAE-19432 Please do not change this logo with link -->
 
 <a target="_blank" href="https://www.microchip.com/" id="top-of-page">
    <picture>
@@ -8,7 +8,13 @@
    </picture>
 </a>
 
-# Update the title for pic18f57q43-find-all-i2c-clients-on-bus-callbacks-printf-errors here
+# PIC18F57Q43 I2C_Host Example Component for CNano Explorer: Find all I2C Clients on Bus (Callbacks, Printf-errors)
+
+When running the application, using the MPLAB Data Visualizer, you should see something similar to the following: 
+![alt text](images/pic18f57q43-find-i2c-clients-on-bus-callbacks-printfErr.png)
+
+The following is the required MCC Melody configuration: 
+![alt text](images/pic18f57q43-find-i2c-clients-on-bus-callbacks-printfErr_configuration.png)
 
 <!-- This is where the introduction to the example goes, including mentioning the peripherals used -->
 
