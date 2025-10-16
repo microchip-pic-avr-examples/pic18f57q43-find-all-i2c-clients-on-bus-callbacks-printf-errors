@@ -16,21 +16,19 @@ The [I<sup>2</sup>C Host Find all Clients Example](https://onlinedocs.microchip.
 
 ![alt text](images/pic18f57q43-i2c-proximity-sensor-find-all-clients-callbacks-printf_intro.png)
 
-In this example, an I<sup>2</sup>C write is attempted for all possible I<sup>2</sup>C client addresses, looking for all clients which respond with an ACK. This builds up a list of valid I2C_Client addresses on the bus, displaying this as a printf message over the UART. The example uses a polled implementation.
+In this example, an I<sup>2</sup>C write is attempted for all possible I<sup>2</sup>C client addresses to identify clients that respond with an ACK. This builds up a list of valid I2C_Client addresses on the bus, displaying this as a printf message over the Universal Asynchronous Receiver and Transmitter (UART). The example uses a polled implementation.
 
-In the Prinft with Error Checking visualization output, as each address is attempted, an ACK or NACK message is printed over the UART.
+As each address is attempted in the Prinft with Error Checking visualization output, an Acknowledge (ACK) or No-Acknowledge (NACK) message is printed over the UART.
 
-When using the [MPLAB® Data Visualizer](https://www.microchip.com/en-us/tools-resources/debug/mplab-data-visualizer "MPLAB® Data Visualizer"), after configuring the Terminal to 115200 'displaying as text in the terminal' the example will look as follows when run.
+When using the [MPLAB® Data Visualizer](https://www.microchip.com/en-us/tools-resources/debug/mplab-data-visualizer "MPLAB® Data Visualizer"), after configuring the Terminal to a baudrate of 115200 and clicking to 'display as text in the terminal' the example will look as shown below.
 
-The below image of the MPLAB Data Visualizer shows the application running on the Curiosity Nano Explorer board, where 10 client devices have been found: 
+The below image of the MPLAB Data Visualizer shows the application running on the Curiosity Nano Explorer board, where ten client devices have been found: 
 
 ![alt text](images/pic18f57q43-find-i2c-clients-on-bus-callbacks-printfErr.png)
 
-The following is a block diagram view of the application, as seen in the [MCC Melody Builder](https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=MCC.MELODY.BUILDER&version=latest&redirect=true "MCC Melody Builder"). 
-
 ## Setup
 
-The following outlines the complete MCC Melody configuration, including all the selected tasks that have been implemented in this example.
+The following outlines the complete MCC Melody configuration, including all the selected tasks that have been implemented in this example, as seen in the MPLAB Code Configurator (MCC) Melody Builder.
 
 ![alt text](images/pic18f57q43-find-i2c-clients-on-bus-callbacks-printfErr_configuration.png)
 
@@ -50,15 +48,15 @@ Example Components are a tight integration of learning material directly into MC
 - [PIC18F57Q43 Data Sheet](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/PIC18F27-47-57Q43-Data-Sheet-40002147F.pdf "PIC18F57Q43 Data Sheet")
 
 ## Software Used
-- [MPLAB® X IDE](https://www.microchip.com/en-us/development-tools-tools-and-software/mplab-x-ide) 6.25 or newer 
-- [MPLAB® XC8](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers/xc8) 3.00 or newer
+- [MPLAB® X IDE](https://www.microchip.com/en-us/development-tools-tools-and-software/mplab-x-ide) v6.25 or newer 
+- [MPLAB® XC8](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers/xc8) v3.00 or newer
 
-- [MPLAB® Code Configurator](https://www.microchip.com/en-us/tools-resources/configure/mplab-code-configurator) (MCC) Plug-in Version 5.6.2 or newer (*Tools>Plugins>Installed*, search: "MCC")
-- [MPLAB® Data Visualizer](https://www.microchip.com/en-us/tools-resources/debug/mplab-data-visualizer) Plug-in Version 1.4.1926 or newer (*Tools>Plugins>Installed*, search: "Data Visualizer")
+- [MPLAB® Code Configurator](https://www.microchip.com/en-us/tools-resources/configure/mplab-code-configurator) (MCC) Plug-in Version v5.6.2 or newer (*Tools>Plugins>Installed*, search: "MCC")
+- [MPLAB® Data Visualizer](https://www.microchip.com/en-us/tools-resources/debug/mplab-data-visualizer) Plug-in Version v1.4.1926 or newer (*Tools>Plugins>Installed*, search: "Data Visualizer")
 - MCC Melody I2C_Host Example Component for the Curiosity Nano Explorer 1.0.0 or newer
-- MCC Core 5.8.2 or newer 
-- SPA Host 1.0.0 or newer
-- MCC Melody Core 2.9.1 or newer
+- MCC Core v5.8.2 or newer 
+- Single Page Application (SPA) Host v1.0.0 or newer
+- MCC Melody Core v2.9.1 or newer
 
 Open the MCC Content Manager ![CM_icon](images/Icon-MPLAB-CM24.png) to verify the MCC Core and MCC Melody Core versions. 
 
