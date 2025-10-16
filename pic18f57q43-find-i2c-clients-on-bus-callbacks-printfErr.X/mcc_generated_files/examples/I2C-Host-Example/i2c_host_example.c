@@ -25,13 +25,13 @@
  * 
  * @ingroup i2c_host example
  * 
- * @version I2C_HOST EXAMPLE Example Version 1.0.0
+ * @version I2C_HOST EXAMPLE Example Version 1.0.1
  *
  * @brief Generated file for
  *        Example:           1. Find all I2C clients on bus 
  *        Implementation:    Interrupts with callbacks 
  *        Visualization:     Printf with error handling   
- *        MCU Device family: PIC18F/18F
+ *        MCU Device family: PIC18
 */
 /* ------------------------------------------------------------------
 
@@ -93,7 +93,8 @@ uint8_t I2C_ProbeAll(const i2c_host_interface_t* i2cHost, uint8_t *deviceAddress
 void I2C_FindAndReportDevices(void)
 {
     uint8_t devicesFound = 0;
-    uint8_t deviceAddresses[128]; 
+    uint8_t deviceAddresses[64];  // Note: Adjust the size of this array if memory constraints arise. 
+                                  // This array only needs to store the addresses of successfully detected devices.
     
     devicesFound = I2C_ProbeAll(i2cHost, deviceAddresses);
 
@@ -114,7 +115,8 @@ int main(void)
     SYSTEM_Initialize();  
     INTERRUPT_GlobalInterruptEnable();
 
-    (int) printf("Example: 1. Find all I2C clients on bus, Implementation: Interrupts with callbacks, Visualization: Printf with error handling\r\n\r\n");
+    (int) printf("Example: 1. Find all I2C clients on bus, Implementation: Interrupts with callbacks, Visualization: Printf with error handling\r\n");
+    (int) printf("MCU Device family: PIC18 \r\n\r\n");
     (int) printf("Looking for all devices on i2cHost\r\n");
     I2C_FindAndReportDevices(); 
 
